@@ -22,82 +22,87 @@
     en: {
       title: 'Half Board & Full Board Menu', tabPackages: 'Packages', tabOpt1: 'Option 1', tabOpt2: 'Option 2', tabDrinks: 'All-Inclusive Drinks',
       halfBoard: 'Half Board', fullBoard: 'Full Board', lunchOrDinner: 'Lunch or Dinner', lunchAndDinner: 'Lunch and Dinner',
-      option1: 'Option 1', option2: 'Option 2', opt1Line: '1 Appetizer / 1 Main Course / 1 Dessert', opt2Line: 'Flame grills or Theme nights',
+      option1: 'Option 1', option2: 'Option 2', opt1Line: '1 Appetizer or Soup / 1 Main Course / 1 Dessert', opt2Line: 'Flame grills or Theme nights',
       servingTimes: 'Daily serving times', lunch: 'Lunch', dinner: 'Dinner', lunchTime: '12 pm – 2 pm', dinnerTime: '6 pm – 9 pm',
-      pick1: 'Please select 1 Appetizer / 1 Main Course / 1 Dessert', pick2: 'Please select 1 Flame grills or Theme night',
-      secAppetizer: 'Appetizer / Salad', secSoup: 'Soup', secMain: 'Thai Main Course', secBurger: 'Burger & Sandwich', secPasta: 'Pasta', secDessert: 'Dessert',
-      steamedRice: 'Steamed rice', flameGrills: 'Flame Grills Section', flame1: 'Beef tenderloin 180 g', flame2: 'Sea bass fillet 150 g', flame3: 'Pork loin steak', flame4: 'Grilled chicken breast',
+      pick1: 'Please select 1 Appetizer or Soup / 1 Main Course / 1 Dessert', pick2: 'Please select 1 Flame grills or Theme night',
+      secAppetizer: 'Appetizer & Salad', secSoup: 'Soup', secMain: 'Thai & Phuket Main Course', secBurger: 'Burger & Sandwich', secPasta: 'Pasta', secDessert: 'Dessert',
+      steamedRice: 'Steamed rice', flameGrills: 'Flame Grills Section', flame1: 'Beef tenderloin 180 g · red wine sauce', flame2: 'Sea bass fillet 150 g · dill beurre blanc', flame3: 'Organic pork chop · wild mushroom sauce', flame4: 'Roasted half baby chicken · tarragon jus',
       orTheme: 'Or you can join the theme night', mon: 'Monday', tue: 'Tuesday', wed: 'Wednesday', fri: 'Friday', sat: 'Saturday', at: 'At', sizeNote: 'Please select from Size S or Size M only',
-      choiceA: 'Choice of beef, chicken or seafood', choiceB: 'Choice of chicken, pork or seafood', choiceC: 'Choice of pork, chicken or seafood',
+      choiceA: 'Choice of chicken, pork, crispy pork, shrimp or squid', choiceB: 'Choice of chicken or pork', choiceC: 'Choice of pork or chicken',
       drinkTitle: 'All-Inclusive Drink Menu', cocktails: 'Cocktails', beer: 'Beer', singleDrinks: 'Single Drinks', softDrink: 'Soft Drink', juices: 'Concentrated Juices', coffeeHot: 'Coffee Hot', iceCoffee: 'Ice Coffee', tea: 'Hot or Ice Tea',
       dCocktails: 'Mojito, Daiquiri, Caipirinha, Caipiroska, Mai Tai, Piña Colada', dBeer: 'Local beer', dSingle: 'Gin, Vodka, Rum, Thai Whiskey', dSoft: 'Coke, Coke light, Sprite, Tonic, Ginger ale, Soda water',
       dJuices: 'Orange juice, Pineapple juice', dCoffee: 'Black coffee, Espresso, Americano, Cappuccino', dTea: 'English tea',
       drinkTitle2: 'Juices & Soft Drinks', dJuices4: 'Orange juice, Pineapple juice, Apple juice, Mango juice',
       served: 'All-inclusive drinks are served during the following times at the following outlets only.', outlet1: '11 am – 9 pm at Marisa Restaurant', outlet2: '11 am – 7 pm at Crocodile Pool Bar',
+      newBadge: 'NEW', flameServed: 'Served with char-grilled vegetables and Lyonnaise potatoes', secPremium: 'Premium Upgrades', premiumNote: 'Replace your main course for a supplement', netPerPerson: 'THB net per person', churrascoNote: 'Surcharge 390 THB net per person', italianNote: 'Italian Night set menu', thai4: 'Thai cuisine of the 4 regions',
     },
     th: {
       title: 'เมนูฮาล์ฟบอร์ด & ฟูลบอร์ด', tabPackages: 'แพ็กเกจ', tabOpt1: 'ตัวเลือกที่ 1', tabOpt2: 'ตัวเลือกที่ 2', tabDrinks: 'เครื่องดื่มออลอินคลูซีฟ',
       halfBoard: 'ฮาล์ฟบอร์ด', fullBoard: 'ฟูลบอร์ด', lunchOrDinner: 'มื้อกลางวัน หรือ มื้อเย็น', lunchAndDinner: 'มื้อกลางวัน และ มื้อเย็น',
-      option1: 'ตัวเลือกที่ 1', option2: 'ตัวเลือกที่ 2', opt1Line: 'อาหารเรียกน้ำย่อย 1 / จานหลัก 1 / ของหวาน 1', opt2Line: 'เมนูย่างเปลวไฟ หรือ ธีมไนท์',
+      option1: 'ตัวเลือกที่ 1', option2: 'ตัวเลือกที่ 2', opt1Line: 'อาหารเรียกน้ำย่อยหรือซุป 1 / จานหลัก 1 / ของหวาน 1', opt2Line: 'เมนูย่างเปลวไฟ หรือ ธีมไนท์',
       servingTimes: 'เวลาให้บริการทุกวัน', lunch: 'มื้อกลางวัน', dinner: 'มื้อเย็น', lunchTime: '12:00 – 14:00 น.', dinnerTime: '18:00 – 21:00 น.',
-      pick1: 'กรุณาเลือก อาหารเรียกน้ำย่อย 1 / จานหลัก 1 / ของหวาน 1', pick2: 'กรุณาเลือก เมนูย่างเปลวไฟ หรือ ธีมไนท์ อย่างใดอย่างหนึ่ง',
-      secAppetizer: 'อาหารเรียกน้ำย่อย / สลัด', secSoup: 'ซุป', secMain: 'จานหลักไทย', secBurger: 'เบอร์เกอร์และแซนด์วิช', secPasta: 'พาสต้า', secDessert: 'ของหวาน',
-      steamedRice: 'ข้าวสวย', flameGrills: 'เมนูย่างเปลวไฟ', flame1: 'เนื้อสันในวัว 180 กรัม', flame2: 'ปลากะพงขาวแล่ 150 กรัม', flame3: 'สเต็กสันนอกหมู', flame4: 'อกไก่ย่าง',
+      pick1: 'กรุณาเลือก อาหารเรียกน้ำย่อยหรือซุป 1 / จานหลัก 1 / ของหวาน 1', pick2: 'กรุณาเลือก เมนูย่างเปลวไฟ หรือ ธีมไนท์ อย่างใดอย่างหนึ่ง',
+      secAppetizer: 'อาหารเรียกน้ำย่อย & สลัด', secSoup: 'ซุป', secMain: 'จานหลักไทย & ภูเก็ต', secBurger: 'เบอร์เกอร์และแซนด์วิช', secPasta: 'พาสต้า', secDessert: 'ของหวาน',
+      steamedRice: 'ข้าวสวย', flameGrills: 'เมนูย่างเปลวไฟ', flame1: 'เนื้อสันในวัว 180 กรัม · ซอสไวน์แดง', flame2: 'ปลากะพงขาวแล่ 150 กรัม · ซอสเนยขาวผักชีลาว', flame3: 'สันนอกหมูออร์แกนิก · ซอสเห็ดป่า', flame4: 'ไก่อ่อนอบครึ่งตัว · ซอสทาร์รากอน',
       orTheme: 'หรือร่วมสนุกกับธีมไนท์', mon: 'วันจันทร์', tue: 'วันอังคาร', wed: 'วันพุธ', fri: 'วันศุกร์', sat: 'วันเสาร์', at: 'ที่', sizeNote: 'เลือกขนาด S หรือ M เท่านั้น',
-      choiceA: 'เลือกเนื้อวัว ไก่ หรืออาหารทะเล', choiceB: 'เลือกไก่ หมู หรืออาหารทะเล', choiceC: 'เลือกหมู ไก่ หรืออาหารทะเล',
+      choiceA: 'เลือกไก่ หมู หมูกรอบ กุ้ง หรือปลาหมึก', choiceB: 'เลือกไก่หรือหมู', choiceC: 'เลือกหมูหรือไก่',
       drinkTitle: 'เมนูเครื่องดื่มออลอินคลูซีฟ', cocktails: 'ค็อกเทล', beer: 'เบียร์', singleDrinks: 'เครื่องดื่มสุราชนิดเดี่ยว', softDrink: 'น้ำอัดลม', juices: 'น้ำผลไม้เข้มข้น', coffeeHot: 'กาแฟร้อน', iceCoffee: 'กาแฟเย็น', tea: 'ชาร้อนหรือชาเย็น',
       dCocktails: 'โมฮิโต้, ไดคีรี, ไคปิริญ่า, ไคปิรอสก้า, ไมไท, ปีญา โคลาดา', dBeer: 'เบียร์ท้องถิ่น', dSingle: 'จิน, วอดก้า, รัม, วิสกี้ไทย', dSoft: 'โค้ก, โค้กไลท์, สไปรท์, โทนิค, จินเจอร์เอล, โซดา',
       dJuices: 'น้ำส้ม, น้ำสับปะรด', dCoffee: 'แบล็กคอฟฟี่, เอสเปรสโซ, อเมริกาโน, คาปูชิโน', dTea: 'ชาอังกฤษ',
       drinkTitle2: 'น้ำผลไม้และน้ำอัดลม', dJuices4: 'น้ำส้ม, น้ำสับปะรด, น้ำแอปเปิ้ล, น้ำมะม่วง',
       served: 'เครื่องดื่มออลอินคลูซีฟให้บริการตามเวลาและสถานที่ต่อไปนี้เท่านั้น', outlet1: '11:00 – 21:00 น. ที่ร้านอาหารมาริสา', outlet2: '11:00 – 19:00 น. ที่ Crocodile Pool Bar',
+      newBadge: 'ใหม่', flameServed: 'เสิร์ฟพร้อมผักย่างและมันฝรั่งลียอนเนส', secPremium: 'อัปเกรดพรีเมียม', premiumNote: 'เปลี่ยนจานหลักของคุณโดยจ่ายเพิ่ม', netPerPerson: 'บาทสุทธิ ต่อท่าน', churrascoNote: 'ชาร์จเพิ่ม 390 บาทสุทธิ ต่อท่าน', italianNote: 'ชุดอาหารอิตาเลียนไนท์', thai4: 'อาหารไทย 4 ภาค',
     },
     ru: {
       title: 'Меню «Полупансион и Полный пансион»', tabPackages: 'Пакеты', tabOpt1: 'Вариант 1', tabOpt2: 'Вариант 2', tabDrinks: 'Напитки «всё включено»',
       halfBoard: 'Полупансион', fullBoard: 'Полный пансион', lunchOrDinner: 'Обед или ужин', lunchAndDinner: 'Обед и ужин',
-      option1: 'Вариант 1', option2: 'Вариант 2', opt1Line: '1 закуска / 1 основное блюдо / 1 десерт', opt2Line: 'Блюда на гриле или тематический вечер',
+      option1: 'Вариант 1', option2: 'Вариант 2', opt1Line: '1 закуска или суп / 1 основное блюдо / 1 десерт', opt2Line: 'Блюда на гриле или тематический вечер',
       servingTimes: 'Время обслуживания ежедневно', lunch: 'Обед', dinner: 'Ужин', lunchTime: '12:00 – 14:00', dinnerTime: '18:00 – 21:00',
-      pick1: 'Пожалуйста, выберите 1 закуску / 1 основное блюдо / 1 десерт', pick2: 'Пожалуйста, выберите одно: блюдо на гриле или тематический вечер',
-      secAppetizer: 'Закуски / салаты', secSoup: 'Супы', secMain: 'Основные блюда тайской кухни', secBurger: 'Бургеры и сэндвичи', secPasta: 'Паста', secDessert: 'Десерты',
-      steamedRice: 'Отварной рис', flameGrills: 'Блюда на гриле', flame1: 'Говяжья вырезка 180 г', flame2: 'Филе сибаса 150 г', flame3: 'Стейк из свиной корейки', flame4: 'Куриная грудка на гриле',
+      pick1: 'Пожалуйста, выберите 1 закуску или суп / 1 основное блюдо / 1 десерт', pick2: 'Пожалуйста, выберите одно: блюдо на гриле или тематический вечер',
+      secAppetizer: 'Закуски и салаты', secSoup: 'Супы', secMain: 'Тайские и пхукетские основные блюда', secBurger: 'Бургеры и сэндвичи', secPasta: 'Паста', secDessert: 'Десерты',
+      steamedRice: 'Отварной рис', flameGrills: 'Блюда на гриле', flame1: 'Говяжья вырезка 180 г · соус из красного вина', flame2: 'Филе сибаса 150 г · бёр блан с укропом', flame3: 'Органическая свиная отбивная · соус из лесных грибов', flame4: 'Запечённая половина молодого цыплёнка · соус с эстрагоном',
       orTheme: 'Или присоединяйтесь к тематическому вечеру', mon: 'Понедельник', tue: 'Вторник', wed: 'Среда', fri: 'Пятница', sat: 'Суббота', at: 'В', sizeNote: 'Пожалуйста, выбирайте только размер S или M',
-      choiceA: 'На выбор: говядина, курица или морепродукты', choiceB: 'На выбор: курица, свинина или морепродукты', choiceC: 'На выбор: свинина, курица или морепродукты',
+      choiceA: 'На выбор: курица, свинина, хрустящая свинина, креветки или кальмар', choiceB: 'На выбор: курица или свинина', choiceC: 'На выбор: свинина или курица',
       drinkTitle: 'Меню напитков «всё включено»', cocktails: 'Коктейли', beer: 'Пиво', singleDrinks: 'Крепкие напитки', softDrink: 'Прохладительные напитки', juices: 'Концентрированные соки', coffeeHot: 'Горячий кофе', iceCoffee: 'Холодный кофе', tea: 'Горячий или холодный чай',
       dCocktails: 'Мохито, Дайкири, Кайпиринья, Кайпироска, Май Тай, Пина Колада', dBeer: 'Местное пиво', dSingle: 'Джин, водка, ром, тайский виски', dSoft: 'Кока-кола, Кока-кола лайт, Спрайт, тоник, имбирный эль, содовая',
       dJuices: 'Апельсиновый сок, ананасовый сок', dCoffee: 'Чёрный кофе, эспрессо, американо, капучино', dTea: 'Английский чай',
       drinkTitle2: 'Соки и прохладительные напитки', dJuices4: 'Апельсиновый, ананасовый, яблочный и манговый соки',
       served: 'Напитки «всё включено» подаются только в указанное время и в указанных заведениях.', outlet1: '11:00 – 21:00 — ресторан Marisa', outlet2: '11:00 – 19:00 — Crocodile Pool Bar',
+      newBadge: 'НОВИНКА', flameServed: 'Подаётся с овощами-гриль и картофелем по-лионски', secPremium: 'Премиум-апгрейд', premiumNote: 'Замените основное блюдо за доплату', netPerPerson: 'THB нетто на человека', churrascoNote: 'Доплата 390 THB нетто на человека', italianNote: 'Сет итальянского вечера', thai4: 'Тайская кухня четырёх регионов',
     },
     zh: {
       title: '半食宿 & 全食宿菜单', tabPackages: '套餐', tabOpt1: '选项一', tabOpt2: '选项二', tabDrinks: '畅饮饮品',
       halfBoard: '半食宿', fullBoard: '全食宿', lunchOrDinner: '午餐或晚餐', lunchAndDinner: '午餐和晚餐',
-      option1: '选项一', option2: '选项二', opt1Line: '1份开胃菜 / 1份主菜 / 1份甜点', opt2Line: '火焰烧烤或主题之夜',
+      option1: '选项一', option2: '选项二', opt1Line: '1份开胃菜或汤 / 1份主菜 / 1份甜点', opt2Line: '火焰烧烤或主题之夜',
       servingTimes: '每日供应时间', lunch: '午餐', dinner: '晚餐', lunchTime: '中午12点 – 下午2点', dinnerTime: '下午6点 – 晚上9点',
-      pick1: '请选择 1份开胃菜 / 1份主菜 / 1份甜点', pick2: '请在火焰烧烤与主题之夜中任选一项',
-      secAppetizer: '开胃菜 / 沙拉', secSoup: '汤', secMain: '泰式主菜', secBurger: '汉堡与三明治', secPasta: '意面', secDessert: '甜点',
-      steamedRice: '白米饭', flameGrills: '火焰烧烤区', flame1: '牛里脊 180克', flame2: '海鲈鱼排 150克', flame3: '猪里脊排', flame4: '烤鸡胸肉',
+      pick1: '请选择 1份开胃菜或汤 / 1份主菜 / 1份甜点', pick2: '请在火焰烧烤与主题之夜中任选一项',
+      secAppetizer: '开胃菜与沙拉', secSoup: '汤', secMain: '泰式与普吉主菜', secBurger: '汉堡与三明治', secPasta: '意面', secDessert: '甜点',
+      steamedRice: '白米饭', flameGrills: '火焰烧烤区', flame1: '牛里脊 180克 · 红酒汁', flame2: '海鲈鱼排 150克 · 莳萝白奶油酱', flame3: '有机猪排 · 野生菌菇酱', flame4: '烤半只嫩鸡 · 龙蒿肉汁',
       orTheme: '或参加主题之夜', mon: '星期一', tue: '星期二', wed: '星期三', fri: '星期五', sat: '星期六', at: '地点：', sizeNote: '请仅选择 S 或 M 份量',
-      choiceA: '可选牛肉、鸡肉或海鲜', choiceB: '可选鸡肉、猪肉或海鲜', choiceC: '可选猪肉、鸡肉或海鲜',
+      choiceA: '可选鸡肉、猪肉、脆皮猪肉、虾或鱿鱼', choiceB: '可选鸡肉或猪肉', choiceC: '可选猪肉或鸡肉',
       drinkTitle: '畅饮饮品菜单', cocktails: '鸡尾酒', beer: '啤酒', singleDrinks: '单品烈酒', softDrink: '软饮', juices: '浓缩果汁', coffeeHot: '热咖啡', iceCoffee: '冰咖啡', tea: '热茶或冰茶',
       dCocktails: '莫吉托、代基里、卡琵莉亚、卡匹洛斯卡、迈泰、椰林飘香', dBeer: '本地啤酒', dSingle: '金酒、伏特加、朗姆酒、泰国威士忌', dSoft: '可乐、轻怡可乐、雪碧、汤力水、姜汁汽水、苏打水',
       dJuices: '橙汁、菠萝汁', dCoffee: '黑咖啡、意式浓缩、美式咖啡、卡布奇诺', dTea: '英式茶',
       drinkTitle2: '果汁与软饮', dJuices4: '橙汁、菠萝汁、苹果汁、芒果汁',
       served: '畅饮饮品仅在以下时间和地点供应。', outlet1: '上午11点至晚上9点：Marisa 餐厅', outlet2: '上午11点至晚上7点：Crocodile 泳池吧',
+      newBadge: '新品', flameServed: '配炭烤蔬菜和里昂风味土豆', secPremium: '高级升级', premiumNote: '补差价即可替换您的主菜', netPerPerson: '泰铢净价/每人', churrascoNote: '附加费 390泰铢净价/每人', italianNote: '意大利之夜套餐', thai4: '泰国四大地区美食',
     },
     ar: {
       title: 'قائمة نصف إقامة وإقامة كاملة', tabPackages: 'الباقات', tabOpt1: 'الخيار 1', tabOpt2: 'الخيار 2', tabDrinks: 'مشروبات «الكل شامل»',
       halfBoard: 'نصف إقامة', fullBoard: 'إقامة كاملة', lunchOrDinner: 'غداء أو عشاء', lunchAndDinner: 'غداء وعشاء',
-      option1: 'الخيار 1', option2: 'الخيار 2', opt1Line: 'طبق مقبلات واحد / طبق رئيسي واحد / حلوى واحدة', opt2Line: 'مشويات على اللهب أو ليلة موضوعية',
+      option1: 'الخيار 1', option2: 'الخيار 2', opt1Line: 'مقبلات أو شوربة واحدة / طبق رئيسي واحد / حلوى واحدة', opt2Line: 'مشويات على اللهب أو ليلة موضوعية',
       servingTimes: 'أوقات التقديم اليومية', lunch: 'الغداء', dinner: 'العشاء', lunchTime: '12 ظهراً – 2 ظهراً', dinnerTime: '6 مساءً – 9 مساءً',
-      pick1: 'يرجى اختيار طبق مقبلات واحد / طبق رئيسي واحد / حلوى واحدة', pick2: 'يرجى اختيار خيار واحد: المشويات على اللهب أو الليلة الموضوعية',
-      secAppetizer: 'المقبلات / السلطات', secSoup: 'الشوربات', secMain: 'الأطباق التايلاندية الرئيسية', secBurger: 'البرغر والساندويتشات', secPasta: 'المعكرونة', secDessert: 'الحلويات',
-      steamedRice: 'أرز مبخّر', flameGrills: 'قسم المشويات على اللهب', flame1: 'فيليه لحم بقري 180 غ', flame2: 'فيليه سمك قاروص 150 غ', flame3: 'ستيك لحم الخنزير', flame4: 'صدر دجاج مشوي',
+      pick1: 'يرجى اختيار مقبلات أو شوربة واحدة / طبق رئيسي واحد / حلوى واحدة', pick2: 'يرجى اختيار خيار واحد: المشويات على اللهب أو الليلة الموضوعية',
+      secAppetizer: 'المقبلات والسلطات', secSoup: 'الشوربات', secMain: 'الأطباق التايلاندية والبوكيتية الرئيسية', secBurger: 'البرغر والساندويتشات', secPasta: 'المعكرونة', secDessert: 'الحلويات',
+      steamedRice: 'أرز مبخّر', flameGrills: 'قسم المشويات على اللهب', flame1: 'فيليه لحم بقري 180 غ · صلصة النبيذ الأحمر', flame2: 'فيليه سمك قاروص 150 غ · صلصة بيرن بلان بالشبت', flame3: 'ريش لحم خنزير عضوي · صلصة الفطر البري', flame4: 'نصف دجاجة صغيرة محمّرة · صلصة الطرخون',
       orTheme: 'أو انضموا إلى الليلة الموضوعية', mon: 'الاثنين', tue: 'الثلاثاء', wed: 'الأربعاء', fri: 'الجمعة', sat: 'السبت', at: 'في', sizeNote: 'يرجى اختيار المقاس S أو M فقط',
-      choiceA: 'اختيار من لحم البقر أو الدجاج أو المأكولات البحرية', choiceB: 'اختيار من الدجاج أو لحم الخنزير أو المأكولات البحرية', choiceC: 'اختيار من لحم الخنزير أو الدجاج أو المأكولات البحرية',
+      choiceA: 'اختيار من الدجاج أو لحم الخنزير أو لحم الخنزير المقرمش أو الروبيان أو الحبار', choiceB: 'اختيار من الدجاج أو لحم الخنزير', choiceC: 'اختيار من لحم الخنزير أو الدجاج',
       drinkTitle: 'قائمة مشروبات «الكل شامل»', cocktails: 'الكوكتيلات', beer: 'البيرة', singleDrinks: 'المشروبات الروحية المفردة', softDrink: 'المشروبات الغازية', juices: 'العصائر المركزة', coffeeHot: 'قهوة ساخنة', iceCoffee: 'قهوة مثلجة', tea: 'شاي ساخن أو مثلج',
       dCocktails: 'موهيتو، دايكيري، كايبيرينها، كايبيروسكا، ماي تاي، بينا كولادا', dBeer: 'بيرة محلية', dSingle: 'جين، فودكا، رم، ويسكي تايلاندي', dSoft: 'كوكاكولا، كوكاكولا لايت، سبرايت، تونيك، جنجر إيل، ماء الصودا',
       dJuices: 'عصير البرتقال، عصير الأناناس', dCoffee: 'قهوة سوداء، إسبريسو، أمريكانو، كابتشينو', dTea: 'شاي إنجليزي',
       drinkTitle2: 'العصائر والمشروبات الغازية', dJuices4: 'عصير البرتقال، عصير الأناناس، عصير التفاح، عصير المانجو',
       served: 'تُقدَّم مشروبات «الكل شامل» في الأوقات والمنافذ التالية فقط.', outlet1: '11 صباحاً – 9 مساءً في مطعم ماريسا', outlet2: '11 صباحاً – 7 مساءً في Crocodile Pool Bar',
+      newBadge: 'جديد', flameServed: 'يُقدَّم مع خضار مشوية على الفحم وبطاطس ليونيز', secPremium: 'ترقيات مميزة', premiumNote: 'استبدل طبقك الرئيسي مقابل رسوم إضافية', netPerPerson: 'بات صافي للشخص الواحد', churrascoNote: 'رسوم إضافية 390 بات صافي للشخص الواحد', italianNote: 'قائمة ليلة إيطالية', thai4: 'المطبخ التايلاندي من المناطق الأربع',
     },
   };
   function hb(key) {
@@ -108,27 +113,32 @@
   // maps an item id to a HBFB_I18N key shown under the dish (the package lets
   // guests pick the protein, which the regular menu item doesn't spell out).
   const HBFB_OPTION1 = [
-    { title: 'secAppetizer', ids: [186, 3, 6, 8] },
-    { title: 'secSoup', ids: [11, 13, 12] },
-    { title: 'secMain', ids: [40, 43, 42, 37, 30, 34, 39, 36, 48], extra: 'steamedRice' },
+    { title: 'secAppetizer', ids: [186, 3, 6, 8, 7, 10, 9] },
+    { title: 'secSoup', ids: [11, 12, 13] },
+    { title: 'secMain', ids: [40, 39, 43, 42, 37, 30, 34, 41, 35, 46, 47, 48, 36], extra: 'steamedRice' },
     { title: 'secBurger', ids: [28, 27, 29, 26] },
-    { title: 'secPasta', ids: [23, 22, 24, 25] },
-    { title: 'secDessert', ids: [50, 52, 49, 51, 54] },
+    { title: 'secPasta', ids: [23, 21, 22, 24, 25] },
+    { title: 'secDessert', ids: [50, 51, 55, 49, 52, 54] },
   ];
   const HBFB_NOTES = { 43: 'choiceA', 42: 'choiceB', 37: 'choiceC' };
-  // Flame grills: plain text lines (the package's cuts/weights differ from the
+  // Dishes marked NEW on the "Half Board & Full Board" menu (rev. 30 Nov).
+  const HBFB_NEW = new Set([7, 10, 9, 21, 41, 35, 46, 47, 55]);
+  // Flame grills: plain text lines (cut / weight / sauce wording differs from the
   // regular Food Menu's flame-grilled dishes); `pork` adds the Contains Pork icon.
   const HBFB_FLAME = [
-    { key: 'flame1' }, { key: 'flame2' }, { key: 'flame3', pork: true }, { key: 'flame4' },
+    { key: 'flame1' }, { key: 'flame2' }, { key: 'flame3', pork: true, isNew: true }, { key: 'flame4', isNew: true },
   ];
+  // Premium upgrades (replace the main course for a supplement, THB net per person).
+  const HBFB_PREMIUM = [{ id: 44, plus: 150 }, { id: 33, plus: 150 }, { id: 32, plus: 150 }, { id: 16, plus: 500 }];
   // Theme nights Mon–Sat as printed on the design (no Thursday). Names/venues
-  // are proper names, so they stay in English in every language.
+  // are proper names, so they stay in English in every language; `nameKey` /
+  // `note` are translated.
   const HBFB_THEMES = [
     { day: 'mon', name: 'Fisherman’s Night', venue: 'Crocodile Bar & Grill', note: 'sizeNote' },
     { day: 'tue', name: 'Asian Night Buffet', venue: 'Marisa Terrace Restaurant' },
-    { day: 'wed', name: 'Marisa Phuketian Set Menu', venue: 'Marisa Terrace Restaurant' },
-    { day: 'fri', name: 'Thai Night', venue: 'Marisa Terrace Restaurant' },
-    { day: 'sat', name: 'Churrasco BBQ Buffet', venue: 'Crocodile Bar & Grill' },
+    { day: 'wed', name: 'La Dolce Vita', venue: 'Marisa Terrace Restaurant', note: 'italianNote' },
+    { day: 'fri', nameKey: 'thai4', venue: 'Marisa Terrace Restaurant' },
+    { day: 'sat', name: 'Churrasco BBQ Buffet', venue: 'Old Siam', note: 'churrascoNote' },
   ];
   const HBFB_TABS = [['packages', 'tabPackages'], ['opt1', 'tabOpt1'], ['opt2', 'tabOpt2'], ['drinks', 'tabDrinks']];
 
@@ -856,15 +866,17 @@
 
   // Same look as a normal Food Menu card, minus the price (everything here is
   // included in the package) and with the optional "choice of ..." note.
-  function renderHbfbCard(item) {
+  function renderHbfbCard(item, pill) {
     const icon = FOOD_ICONS[(item.food_color_code || 0) % FOOD_ICONS.length];
     const note = HBFB_NOTES[item.id];
     return `
       <div class="item-card hbfb-card" data-item="${item.id}">
         <div class="item-image" style="${item.image ? `background-image:url('${item.image}')` : ''}">${item.image ? '' : icon}</div>
         <div class="item-body">
+          ${pill ? `<div class="set-extra-pill">${escapeHtml(pill)}</div>` : ''}
           <div class="item-name-row">
             <div class="item-name">${escapeHtml(fmt(item.name))}</div>
+            ${HBFB_NEW.has(item.id) ? `<span class="hbfb-new">${escapeHtml(hb('newBadge'))}</span>` : ''}
             ${renderDietaryIcons(item.dietary)}
           </div>
           ${fmt(item.description) ? `<div class="item-desc">${escapeHtml(fmt(item.description))}</div>` : ''}
@@ -917,8 +929,9 @@
       <div class="hbfb-pick">${escapeHtml(hb('pick2'))}</div>
       <section class="hbfb-section">
         <h2>${escapeHtml(hb('flameGrills'))}</h2>
+        <div class="hbfb-extra" style="margin: 0 0 10px">${escapeHtml(hb('flameServed'))}</div>
         <ul class="hbfb-list">
-          ${HBFB_FLAME.map((f) => `<li><span>${escapeHtml(hb(f.key))}</span>${f.pork ? renderDietaryIcons({ contains_pork: true }) : ''}</li>`).join('')}
+          ${HBFB_FLAME.map((f) => `<li><span>${escapeHtml(hb(f.key))}</span>${f.isNew ? `<span class="hbfb-new">${escapeHtml(hb('newBadge'))}</span>` : ''}${f.pork ? renderDietaryIcons({ contains_pork: true }) : ''}</li>`).join('')}
         </ul>
       </section>
       <div class="hbfb-or"><span>${escapeHtml(hb('orTheme'))}</span></div>
@@ -926,11 +939,16 @@
         ${HBFB_THEMES.map((th) => `
           <div class="hbfb-theme">
             <div class="hbfb-theme-day">${escapeHtml(hb(th.day))}</div>
-            <div class="hbfb-theme-name">${escapeHtml(th.name)}</div>
+            <div class="hbfb-theme-name">${escapeHtml(th.nameKey ? hb(th.nameKey) : th.name)}</div>
             ${th.note ? `<div class="hbfb-theme-note">${escapeHtml(hb(th.note))}</div>` : ''}
             <div class="hbfb-theme-venue">${escapeHtml(hb('at'))} ${escapeHtml(th.venue)}</div>
           </div>`).join('')}
       </div>
+      <section class="hbfb-section hbfb-premium">
+        <h2>${escapeHtml(hb('secPremium'))}</h2>
+        <div class="hbfb-extra" style="margin: 0 0 12px">${escapeHtml(hb('premiumNote'))}</div>
+        <div class="item-grid">${HBFB_PREMIUM.map((p) => { const it = hbfbItem(p.id); return it ? renderHbfbCard(it, `+${p.plus} ${escapeHtml(hb('netPerPerson'))}`) : ''; }).join('')}</div>
+      </section>
       ${renderDietaryLegend()}
     `;
   }

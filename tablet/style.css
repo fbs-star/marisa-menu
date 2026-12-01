@@ -936,3 +936,11 @@ body[data-lang="th"] .hbfb-drink-title, body[data-lang="zh"] .hbfb-drink-title, 
 .set-card { cursor: default; }
 .set-card:active { transform: none; }
 .content:has(.set-summary) { padding-bottom: 60px; }
+
+/* HB/FB rev. 30 Nov: NEW badge + premium upgrades */
+.hbfb-new {
+  display: inline-block; font-size: 10.5px; font-weight: 800; letter-spacing: 0.05em; text-transform: uppercase;
+  padding: 2px 8px; border-radius: 4px; background: #b5623a; color: #fff; line-height: 1.4; white-space: nowrap;
+}
+.hbfb-list .hbfb-new { margin-inline-start: 8px; vertical-align: middle; }
+.hbfb-premium .set-extra-pill { font-size: 13px; }
