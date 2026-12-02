@@ -881,7 +881,6 @@
           ${pill ? `<div class="set-extra-pill">${escapeHtml(pill)}</div>` : ''}
           <div class="item-name-row">
             <div class="item-name">${escapeHtml(fmt(item.name))}</div>
-            ${HBFB_NEW.has(item.id) ? `<span class="hbfb-new">${escapeHtml(hb('newBadge'))}</span>` : ''}
             ${renderDietaryIcons(item.dietary)}
           </div>
           ${fmt(item.description) ? `<div class="item-desc">${escapeHtml(fmt(item.description))}</div>` : ''}
@@ -921,7 +920,7 @@
         return `
           <section class="hbfb-section">
             <h2>${escapeHtml(hb(sec.title))}</h2>
-            <div class="item-grid">${items.map(renderHbfbCard).join('')}</div>
+            <div class="item-grid">${items.map((it) => renderHbfbCard(it)).join('')}</div>
             ${sec.extra ? `<div class="hbfb-extra">+ ${escapeHtml(hb(sec.extra))}</div>` : ''}
           </section>`;
       }).join('')}
@@ -936,7 +935,7 @@
         <h2>${escapeHtml(hb('flameGrills'))}</h2>
         <div class="hbfb-extra" style="margin: 0 0 10px">${escapeHtml(hb('flameServed'))}</div>
         <ul class="hbfb-list">
-          ${HBFB_FLAME.map((f) => `<li><span>${escapeHtml(hb(f.key))}</span>${f.isNew ? `<span class="hbfb-new">${escapeHtml(hb('newBadge'))}</span>` : ''}${f.pork ? renderDietaryIcons({ contains_pork: true }) : ''}</li>`).join('')}
+          ${HBFB_FLAME.map((f) => `<li><span>${escapeHtml(hb(f.key))}</span>${f.pork ? renderDietaryIcons({ contains_pork: true }) : ''}</li>`).join('')}
         </ul>
       </section>
       <div class="hbfb-or"><span>${escapeHtml(hb('orTheme'))}</span></div>
