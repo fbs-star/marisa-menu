@@ -143,7 +143,7 @@
     { day: 'tue', name: 'Asian Night Buffet', venue: 'Marisa Terrace Restaurant' },
     { day: 'wed', name: 'La Dolce Vita', venue: 'Marisa Terrace Restaurant', note: 'italianNote' },
     { day: 'fri', nameKey: 'thai4', venue: 'Marisa Terrace Restaurant' },
-    { day: 'sat', name: 'Churrasco BBQ Buffet', venue: 'Old Siam', note: 'churrascoNote' },
+    { day: 'sat', name: 'Churrasco BBQ Buffet', note: 'churrascoNote' },
   ];
   const HBFB_TABS = [['packages', 'tabPackages'], ['opt1', 'tabOpt1'], ['opt2', 'tabOpt2'], ['drinks', 'tabDrinks']];
 
@@ -945,7 +945,7 @@
             <div class="hbfb-theme-day">${escapeHtml(hb(th.day))}</div>
             <div class="hbfb-theme-name">${escapeHtml(th.nameKey ? hb(th.nameKey) : th.name)}</div>
             ${th.note ? `<div class="hbfb-theme-note">${escapeHtml(hb(th.note))}</div>` : ''}
-            <div class="hbfb-theme-venue">${escapeHtml(hb('at'))} ${escapeHtml(th.venue)}</div>
+            ${th.venue ? `<div class="hbfb-theme-venue">${escapeHtml(hb('at'))} ${escapeHtml(th.venue)}</div>` : ''}
           </div>`).join('')}
       </div>
       <section class="hbfb-section hbfb-premium">
